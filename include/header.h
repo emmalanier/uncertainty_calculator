@@ -3,6 +3,13 @@
 #ifndef HEADER_H
 #define HEADER_H
 
+#include <cstdlib>
+#include <iostream>
+#include <string.h>
+#include <vector>
+
+std::vector get_values();
+double mean_value(std::vector);
 double standard_deviation();
 double variance();
 double statistical_dispersion();
