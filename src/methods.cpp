@@ -10,7 +10,7 @@ std::vector get_values()
     std::cout << "How many values ?" << std::endl;
     std::cin >> values_number;
 
-    for(int i=0; i<values_number)
+    for(int i=0; i<values_number; i++)
     {
         std::cout << "Enter measure #" << i+1 <<":"<< std::endl;
         std::cin << u_input;
@@ -30,7 +30,7 @@ double mean_value(std::vector& values)
 
 
     //Calculating mean value
-    for(int i=0; i<values.size())
+    for(int i=0; i<values.size(); i++)
     {
         values_summed += values[i];
     }
@@ -40,19 +40,24 @@ double mean_value(std::vector& values)
     return result;
 }
 
-double standard_deviation()
-{
-
-}
-
-double variance()
+double standard_deviation(double& variance)
 {
     double result;
-    double summed_sq_diff;
+    result = sqrt(variance);
     return result;
 }
 
-double statistical_dispersion()
+double variance(std::vector& values, double& mean_value)
 {
+    double result;
+    double summed_sq_diff;
 
+    for(int i=0; i<values.size(); i++)
+    {
+        summed_sq_diff += (mean_value-values[i])*(mean_value-values[i]);
+    }
+
+    result = summed_sq_diff*(1.0/(1.0*values.size()-2.0))
+
+    return result;
 }

@@ -9,6 +9,7 @@ include_directories(include)
 
 set(SOURCES
     src/main.cpp
+    src/methods.cpp
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})
